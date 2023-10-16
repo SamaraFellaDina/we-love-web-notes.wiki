@@ -1,5 +1,13 @@
 # Wie is Tim Borst?
 
-# Wat heeft hij besproken tijdens zijn lichting?
+Tim heeft zijn eigen geschiedenis verteld van toen hij klaar was met zijn CMD studie, tot en met nu. Hij is in 2006/2007 geslaagd en heeft zijn studie Communicatie Multimedia Design gehaald. Hij wou daarna erg graag het frontend vlak op, waarbij hij zijn eenmanszaak is gestart. Samen met een paar vrienden heeft hij een studio kunnen huren (die overgins erg goedkoop was). Hij heeft in het verhaal verteld dat hij eigenlijk altijd "ja" zegt tegen een opdracht, waardoor hij ook veel klanten had. Hij en zijn vrienden hielpen elkaar met een opdracht en zagen elkaar expertises in. Uiteindelijk zijn ze samen een agency gestart wat uiteindelijk uitgroeide tot een middelgroot bedrijf. Ze hielpen bedrijven als Audi en meer. Hij heeft erg veel geleerd van de tijd. Nogmaals, hij en zijn collega's zeiden alleen maar ja, ja en ja. Hierdoor heeft hij ook dingen geleerd waar hij eerder geen verstand van had. Maar hij merkte daardoor ook dat hij steeds minder werk deed waarvan die hield. Hierdoor is hij in 2019 wegegaan bij het bedrijf wat die heeft opgericht met zijn vrienden en is hij weer voor zichzelf begonnen. 
 
-# Wat heb je geleerd van zijn lichting?
+Tijdens deze reis is hij veel conflicten tegengekomen. Hij heeft geleerd ALTIJD een offerte te sturen naar een klant. En om eens een oogje te houden in de finacien. Hij vond het werk zo leuk dat hij soms de onderdelen die erbij kwamen kijken niet voor ogen had. Toch is hij erg blij dat die hier is gekomen en dit mooie werk heeft kunnen maken.
+
+## Wat heeft hij besproken tijdens zijn lichting?
+
+Hij heeft erg veel verteld over zijn eigen leven. Over hoe hij is begonnen met van zijn studie, zijn werk maken. Hij heeft ook veel tips gegeven over hoe je voor jezelf begint. Hij heeft mij verder ook zien over dat het belangrijk is om ambitie te hebben voor je werk en ook een uitdaging durft aan te gaan. Hij heeft ook veel van zijn werk laten zien en verteld over met welke bedrijven hij heeft gewerkt. 
+
+## Wat heb je geleerd van zijn lichting?
+
+Hij heeft enorm veel werk laten zien van zichzelf, wat mij enorm veel motivatie gaf. Hij heeft ons ook veel verteld over dat het goed is om veel te leren tijdens het werk en het samenwerken met zijn collega's/vrienden. Ook vertelde hij dat hij soms meer visie moest hebben voor andere dingen als bijvoorbeeld de finacien, dat was ook erg goed om te weten. Door deze lichting kreeg ik een betere visie over hoe een toekomst na deze studie me kan bieden, naast de expertises die ik al beheers heb ik goed voor ogen hoe mijn eigen pad kan verlopen
