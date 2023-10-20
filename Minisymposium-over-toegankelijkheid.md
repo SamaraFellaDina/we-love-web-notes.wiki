@@ -1,0 +1,3 @@
+We hadden een college in de officiele collegezaal van de HVA. Daar hebben wij verschillende lichtingen gehad over toegankelijkheid. Er waren ook tolkers aanwezig. 
+
+Een van de presentatoren was doof, dus zij ging in gebaren taal (met de tolkers die het vertaalde) wat voor hindernissen er zijn wanneer je doof door het leven gaat. Zo zijn er dingen besproken over de belfunctie, over contact met mensen en het gebruik van het web
