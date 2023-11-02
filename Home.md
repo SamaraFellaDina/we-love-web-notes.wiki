@@ -2,7 +2,9 @@ Hi! Welkom bij de we<3web wiki waarbij ik alle notities bij hou die we bij de li
 
 # We<3web notities
 
+* [Lichting met de HVA]()
 * [Lichting met Tim Borst](https://github.com/SamaraFellaDina/we-love-web-notes/wiki/Tim-Borst)
+* [Lichting met Ischa Gast]()
 
 
 _Gemaakt door @samarafelladina_
