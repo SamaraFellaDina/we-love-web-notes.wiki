@@ -30,7 +30,7 @@ Er zijn verschillende manieren om een font te gebruiken voor een website.
 * Vervolgens kan je ook een font laten importeren van een interne server. Wat betekend dat? Het houdt eigenlijk in dat je een font importeerd die in je eigen mappenstructuur staat. Denk dan aan fonts als New Hero of Roboto.
     1. Om dit font te kunnen importeren, maak je gebruik van een `@font-face`. Hierdoor wordt het font geimplenmenteerd in je eigen code.
 
-```
+```css
 @font-face {
     font-family: 'poppins';
     src: url('...\assets\docs\fonts\Poppins-Regular.ttf')format('truetype');
