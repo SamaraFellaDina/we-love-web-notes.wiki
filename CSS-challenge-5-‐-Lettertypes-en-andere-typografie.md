@@ -6,7 +6,6 @@ Handige sites:
 * [Font-squirrel.com](Font-squirrel.com)
 
 
-***
 
 # Typografie
 Er zijn verschillende manieren om een font te gebruiken voor een website.
@@ -37,14 +36,34 @@ Er zijn verschillende manieren om een font te gebruiken voor een website.
 }
 ```
 
-    2. Dit is ook wellicht de beste manier van het gebruiken van fonts.
-    3. Wanneer je het font importeerd, zorg dat hij bovenaan de code staat, dit is dan het eerste wat word geimporteerd van alles.
-    4. Het beste font-bestand wat je kan gebruiken is een woff(2) bestand, zorg er wel voor dat alle varierende bestanden hiervan ook in de code staan. Denk aan bestanden als WOFF, WOFF2, TFF en zo door. Dit is handig, omdat sommige computers verouderd zijn of verouderede browsers gebruiken, waardoor de kans bestaat dat het font misschien totaal niet laadt.
-        1. Wat betekenen deze bestanden?
-            1. WOFF
-            2. WOFF2
-            3. TFF
-        2. @font-face kan je meerdere links geven, zodat als het systeem het ene bestand niet kan laden, er meerdere opties zijn. Dit heeft te maken met de browserversie van de gebruiker.
-3. Je kan verder ook van andere sites hun fonts downloaden. Hou er rekening mee dat deze fonts ook een licentie hebben en daardoor niet zomaar voor alles kan worden gebruikt.
-4. Er bestaat ook een site waarbij je de verschillende bestanden kan downloaden van een font. Dus wanneer je alleen het TFF bestand hebt van het font, kan je via deze site ook de overige bestanden verkrijgen. Deze site is [font-squirrel.com](http://font-squirrel.com/)
-5. Er zijn ook variabele fonts, waarbij je de dikte, grootte en andere dingen aan het font kan aanpassen.
+* Dit is ook wellicht de beste manier van het gebruiken van fonts.
+* Wanneer je het font importeerd, zorg dat hij bovenaan de code staat, dit is dan het eerste wat word geimporteerd van alles.
+* Het beste font-bestand wat je kan gebruiken is een woff(2) bestand, zorg er wel voor dat alle varierende bestanden hiervan ook in de code staan. Denk aan bestanden als WOFF, WOFF2, TFF en zo door. Dit is handig, omdat sommige computers verouderd zijn of verouderede browsers gebruiken, waardoor de kans bestaat dat het font misschien totaal niet laadt.
+* @font-face kan je meerdere links geven, zodat als het systeem het ene bestand niet kan laden, er meerdere opties zijn. Dit heeft te maken met de browserversie van de gebruiker.
+
+```css
+@font-face {
+    font-family: 'poppins';
+    src: 
+    url('...\assets\docs\fonts\Poppins-Regular.woff2')format('woff2'),
+    url('...\assets\docs\fonts\Poppins-Regular.woff')format('woff'),
+    url('...\assets\docs\fonts\Poppins-Regular.ttf')format('truetype');
+    
+}
+```
+
+### Wat betekenen deze bestanden?
+#### Woff & Woff2
+Is een gecomprimeerde versie van OTF (OpenType) & TTF (TrueType). Dit bestand heeft ook licentie info in het font zelf zitten. Denk aan informatie over het bedrijf en de maker van het font. Dit is wellicht ook een van de meest voordelige bestanden die je kan gebruiken voor je website. Niet alleen bevat het nuttige info in het font, het laadt dus ook erg snel.
+
+#### TTF
+Ookwel bekend als TrueType font. 
+
+***
+
+* Je kan verder ook van andere sites hun fonts downloaden. Hou er rekening mee dat deze fonts ook een licentie hebben en daardoor niet zomaar voor alles kan worden gebruikt.
+* Er bestaat ook een site waarbij je de verschillende bestanden kan downloaden van een font. Dus wanneer je alleen het TFF bestand hebt van het font, kan je via deze site ook de overige bestanden verkrijgen. Deze site is [font-squirrel.com](http://font-squirrel.com/)
+* Er zijn ook variabele fonts, waarbij je de dikte, grootte en andere dingen aan het font kan aanpassen.
+
+# Artikelen 
+* [https://css-tricks.com/snippets/css/using-font-face-in-css/](https://css-tricks.com/snippets/css/using-font-face-in-css/)
