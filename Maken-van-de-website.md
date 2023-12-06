@@ -70,7 +70,7 @@ Hier is die wel goed toegepast.
                 <p class="date">10 oktober 2023</p>
                 </a>    
             </div>
-          </div>
+</div>
 ```
 
 # Bronnen
