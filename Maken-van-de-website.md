@@ -71,7 +71,7 @@ Hier is die wel goed toegepast.
                 </a>    
             </div>
           </div>
-
+```
 
 # Bronnen
 * [https://css-tricks.com/change-color-of-svg-on-hover/](https://css-tricks.com/change-color-of-svg-on-hover/)
