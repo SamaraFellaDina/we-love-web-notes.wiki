@@ -9,5 +9,6 @@ Hi! Welkom bij de we<3web wiki waarbij ik alle notities bij hou die we bij de li
 * [5. Lichting met Yolijn van Der kolk](https://github.com/SamaraFellaDina/we-love-web-notes/wiki/5.-Lichting-met-Yolijn-van-Der-kolk)
 * [6. Css challenge transitions & transforms](https://github.com/SamaraFellaDina/we-love-web-notes/wiki/6.-Css-challenge-transitions-&-transforms)
 * [7. JavaScript challenge met Joost](https://github.com/SamaraFellaDina/we-love-web-notes/wiki/7.-JavaScript-challenge-met-Joost)
+* [8. Lichting met Fenna de Wilde](https://github.com/SamaraFellaDina/we-love-web-notes/wiki/8.-Lichting-met-Fenna-de-Wilde)
 
 _Gemaakt door @samarafelladina_
